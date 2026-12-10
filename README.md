@@ -252,9 +252,9 @@ experimentally established physical results is made.*
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoseAlexandreSilvaQC&show_icons=true&rank_icon=github&hide_border=true&border_radius=8&bg_color=30,010409,0A1A33&title_color=39C5FF&text_color=8FA9C4&icon_color=00BFFF" />
+<img height="165" src="./profile/stats.svg" />
 &nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAlexandreSilvaQC&layout=compact&langs_count=8&hide_border=true&border_radius=8&bg_color=30,010409,0A1A33&title_color=39C5FF&text_color=8FA9C4" />
+<img height="165" src="./profile/top-langs.svg" />
 
 <br/><br/>
 
@@ -262,14 +262,9 @@ experimentally established physical results is made.*
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JoseAlexandreSilvaQC&bg_color=010409&color=8FA9C4&title_color=39C5FF&line=00BFFF&point=EAF8FF&area=true&area_color=102B55&hide_border=true&radius=8" />
-
-<!-- If you already run lowlighter/metrics, you may replace this entire
-     section with: <img width="100%" src="./github-metrics.svg" /> -->
+<img width="100%" src="./profile/activity-graph.svg" />
 
 </div>
-
----
 
 ## 08 / DIRECTIVE
 
