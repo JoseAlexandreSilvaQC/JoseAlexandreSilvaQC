@@ -47,8 +47,6 @@ jose@frontier:~$ ./research --domains
 > defensive_security        [ENGINEERING]
 > quantum_inspired_defense  [EXPERIMENTAL]
 
-jose@frontier:~$ ./lab --rules-of-engagement
-> isolated VMs only · authorized assets only · defense-first
 ```
 
 ---
