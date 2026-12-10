@@ -110,29 +110,6 @@ If a model cannot survive an experiment, it does not survive this README.
 <tr>
 <td width="50%" valign="top">
 
-### ◈ String Computing <sub>· exploratory</sub>
-
-Computation inspired by the mathematics of strings:
-
-- Discrete, higher-dimensional state spaces
-- Geometry-driven encodings
-- Interaction-graph architectures
-- Experimental architecture design
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Quark Computing <sub>· exploratory</sub>
-
-Ternary architectures inspired by color charge:
-
-- R / G / B color states as a qutrit-like basis
-- SU(3)-inspired symmetry & integrity checks
-- Confinement-inspired isolation boundaries
-- Theoretical seed of the QRDDM-LAB program
-
-</td>
-</tr>
 </table>
 
 ---
