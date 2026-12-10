@@ -46,8 +46,6 @@ jose@frontier:~$ cat doctrine.txt
 jose@frontier:~$ ./research --domains
 > defensive_security        [ENGINEERING]
 > quantum_inspired_defense  [EXPERIMENTAL]
-> string_computing          [THEORETICAL]
-> quark_computing           [THEORETICAL · ternary color-state models]
 
 jose@frontier:~$ ./lab --rules-of-engagement
 > isolated VMs only · authorized assets only · defense-first
@@ -236,8 +234,6 @@ Harmonization of MODIS / VIIRS hotspot data for wildfire intelligence.
 | Quantum algorithms | Study + simulation |
 | Qutrit / qudit architectures | Exploratory |
 | Quantum-inspired defense (QRDDM) | Experimental prototypes |
-| String computing | Conceptual / mathematical |
-| Quark computing | Conceptual / mathematical |
 
 *Physical theories are used as mathematical inspiration. No claim of
 experimentally established physical results is made.*
