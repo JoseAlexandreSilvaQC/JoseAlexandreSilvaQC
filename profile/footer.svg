@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 120" role="img" aria-label="Frontier Systems footer wave">
+  <defs>
+    <linearGradient id="fa" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00BFFF"/><stop offset=".55" stop-color="#102B55"/><stop offset="1" stop-color="#0A1A33"/>
+    </linearGradient>
+    <linearGradient id="fb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A1A33"/><stop offset="1" stop-color="#00BFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="850" height="120" fill="#010409"/>
+  <path d="M0 0 H850 V18 C720 52 560 4 410 30 S130 60 0 30 Z" fill="url(#fb)" opacity=".3"/>
+  <path d="M0 0 H850 V28 C700 66 540 8 400 38 S120 74 0 42 Z" fill="url(#fa)" opacity=".9"/>
+</svg>
