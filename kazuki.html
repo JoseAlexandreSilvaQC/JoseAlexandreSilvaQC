@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KAZUKI · Aqua Mode</title>
+<style>
+  html,body{margin:0;height:100%;background:#010409;overflow:hidden}
+  canvas{display:block;width:100vw;height:100vh;touch-action:none}
+  #hud{position:fixed;top:14px;left:16px;font:12px/1.7 'JetBrains Mono',Consolas,monospace;color:#39C5FF;letter-spacing:2px;user-select:none;pointer-events:none}
+  #hud small{color:#5A7A99}
+  #mood{position:fixed;bottom:14px;right:18px;font:12px 'JetBrains Mono',Consolas,monospace;color:#39C5FF;letter-spacing:2px;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="hud">// KAZUKI · AQUA MODE<br><small>move: he swims to you · click: pet him · idle: he naps</small></div>
+<div id="mood">MOOD: NEUTRAL</div>
+<canvas id="c"></canvas>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+if(!CanvasRenderingContext2D.prototype.roundRect){CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){r=Math.min(r,w/2,h/2);this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();return this}}
+let W,H;function resize(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',resize);resize();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function now(){return performance.now()/1000}
+const pet={x:W/2,y:H/2,vx:0,vy:0,face:1,mood:'NEUTRAL',blink:0,nextBlink:2.5,happyUntil:0,lastInput:now()};
+const target={x:W/2,y:H/2};let hasPointer=false;
+const bubbles=[],hearts=[],bits=[];
+for(let i=0;i<26;i++)bits.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*1.6,s:.2+Math.random()*.5});
+function spawnBubble(x,y,r){bubbles.push({x,y,r:r||2+Math.random()*3,vy:-(.4+Math.random()*.9),life:1})}
+addEventListener('pointermove',e=>{target.x=e.clientX;target.y=e.clientY;hasPointer=true;pet.lastInput=now()});
+addEventListener('pointerdown',e=>{target.x=e.clientX;target.y=e.clientY;hasPointer=true;pet.happyUntil=now()+2.5;pet.lastInput=now();
+  for(let i=0;i<6;i++)hearts.push({x:pet.x+(Math.random()*44-22),y:pet.y-30,vy:-(.6+Math.random()),life:1});
+  for(let i=0;i<8;i++)spawnBubble(pet.x-20*pet.face+Math.random()*12,pet.y+Math.random()*24-12)});
+let last=now(),jetTimer=0;
+function frame(){const t=now(),dt=Math.min(t-last,.05);last=t;
+  const idle=t-pet.lastInput;
+  if(t<pet.happyUntil)pet.mood='HAPPY';
+  else if(idle>8)pet.mood='SLEEPY';
+  else if(hasPointer)pet.mood='CURIOUS';
+  else pet.mood='NEUTRAL';
+  if(!hasPointer||pet.mood==='SLEEPY'){target.x=W/2+Math.sin(t*.13)*W*.3;target.y=H/2+Math.sin(t*.09)*H*.25}
+  const sp=pet.mood==='SLEEPY'?.35:1;
+  const dx=target.x-pet.x,dy=target.y-pet.y,d=Math.hypot(dx,dy);
+  const acc=reduced?0:Math.min(d,160)*6*sp;
+  if(d>4){pet.vx+=dx/d*acc*dt;pet.vy+=dy/d*acc*dt}
+  const drag=Math.pow(.9,dt*60);pet.vx*=drag;pet.vy*=drag;
+  const vmax=(reduced?30:150)*sp,v=Math.hypot(pet.vx,pet.vy);
+  if(v>vmax){pet.vx*=vmax/v;pet.vy*=vmax/v}
+  pet.x+=pet.vx*dt;pet.y+=pet.vy*dt;
+  if(Math.abs(pet.vx)>6)pet.face=pet.vx>0?1:-1;
+  pet.nextBlink-=dt;if(pet.nextBlink<=0){pet.blink=.18;pet.nextBlink=2.5+Math.random()*3}
+  pet.blink=Math.max(0,pet.blink-dt);
+  jetTimer-=dt;if(jetTimer<=0&&v>20){spawnBubble(pet.x-46*pet.face,pet.y+4,2);jetTimer=.12}
+  if(Math.random()<dt*2)spawnBubble(Math.random()*W,H+6);
+  draw(t,dt,v);
+  document.getElementById('mood').textContent='MOOD: '+pet.mood;
+  requestAnimationFrame(frame)}
+function draw(t,dt,v){ctx.clearRect(0,0,W,H);
+  ctx.fillStyle='rgba(57,197,255,.25)';
+  for(const b of bits){b.x+=b.s*dt*8;if(b.x>W+4)b.x=-4;ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,7);ctx.fill()}
+  ctx.strokeStyle='rgba(42,111,168,.7)';ctx.lineWidth=1.5;
+  for(let i=bubbles.length-1;i>=0;i--){const b=bubbles[i];b.y+=b.vy*dt*60;b.x+=Math.sin(t*2+b.y*.05)*.3;b.life-=dt*.25;
+    if(b.y<-10||b.life<=0){bubbles.splice(i,1);continue}
+    ctx.globalAlpha=Math.max(0,b.life);ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,7);ctx.stroke()}
+  ctx.globalAlpha=1;ctx.fillStyle='#39C5FF';
+  for(let i=hearts.length-1;i>=0;i--){const h=hearts[i];h.y+=h.vy*dt*60;h.life-=dt*.7;
+    if(h.life<=0){hearts.splice(i,1);continue}
+    ctx.globalAlpha=h.life;heart(h.x,h.y,6);ctx.fill()}
+  ctx.globalAlpha=1;robot(t,v)}
+function heart(x,y,s){ctx.beginPath();ctx.moveTo(x,y+s*.3);ctx.bezierCurveTo(x-s,y-s*.6,x-s*.4,y-s*1.2,x,y-s*.4);ctx.bezierCurveTo(x+s*.4,y-s*1.2,x+s,y-s*.6,x,y+s*.3);ctx.closePath()}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r)}
+function robot(t,v){const bob=reduced?0:Math.sin(t*2.2)*4,tilt=reduced?0:Math.sin(t*1.7)*.06+Math.max(-.12,Math.min(.12,pet.vy*.002));
+  ctx.save();ctx.translate(pet.x,pet.y+bob);ctx.rotate(tilt);ctx.scale(pet.face,1);
+  ctx.save();ctx.translate(-52,0);ctx.rotate(reduced?0:t*(v>15?14:4));
+  ctx.fillStyle='rgba(57,197,255,.9)';ctx.beginPath();ctx.ellipse(0,0,3,11,0,0,7);ctx.fill();
+  ctx.globalAlpha=.5;ctx.beginPath();ctx.ellipse(0,0,11,3,0,0,7);ctx.fill();ctx.restore();
+  ctx.fillStyle='#0E2A4A';ctx.strokeStyle='#1E4A7A';ctx.lineWidth=1.5;
+  rr(-48,-5,10,10,3);ctx.fill();ctx.stroke();
+  ctx.save();ctx.translate(-4,25);ctx.rotate(reduced?0:Math.sin(t*7)*.25);
+  ctx.beginPath();ctx.ellipse(0,0,11,5,0,0,7);ctx.fill();ctx.stroke();ctx.restore();
+  ctx.lineWidth=2.5;ctx.fillStyle='#0A1220';rr(-38,-26,76,52,26);ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.moveTo(0,-26);ctx.lineTo(0,-38);ctx.stroke();
+  ctx.lineWidth=1.5;ctx.fillStyle='#050B14';ctx.strokeStyle='#14305E';rr(-18,-17,42,32,11);ctx.fill();ctx.stroke();
+  ctx.save();ctx.shadowColor='#00BFFF';ctx.shadowBlur=14;
+  const blink=pet.blink>0?0.12:1,m=pet.mood;
+  ctx.strokeStyle='#00BFFF';ctx.fillStyle='#00BFFF';ctx.lineWidth=3;ctx.lineCap='round';
+  const eye=(x,y,r)=>{ctx.save();ctx.translate(x,y);ctx.scale(1,blink);ctx.beginPath();ctx.arc(0,0,r,0,7);ctx.fill();ctx.restore()};
+  if(m==='HAPPY'){ctx.beginPath();ctx.moveTo(-6,-2);ctx.quadraticCurveTo(0,-8,6,-2);ctx.stroke();ctx.beginPath();ctx.moveTo(8,-2);ctx.quadraticCurveTo(14,-8,20,-2);ctx.stroke()}
+  else if(m==='SLEEPY'){ctx.beginPath();ctx.moveTo(-6,-2);ctx.lineTo(6,-2);ctx.stroke();ctx.beginPath();ctx.moveTo(8,-2);ctx.lineTo(20,-2);ctx.stroke()}
+  else if(m==='CURIOUS'){eye(0,-2,5);eye(14,-3,7.5)}
+  else{eye(0,-3,6);eye(14,-3,6)}
+  if(m==='CURIOUS'||m==='NEUTRAL'){ctx.fillStyle='#A9ECFF';ctx.beginPath();ctx.arc(16,-5.5,2,0,7);ctx.fill()}
+  ctx.strokeStyle='#39C5FF';ctx.fillStyle='#39C5FF';ctx.lineWidth=2;
+  if(m==='HAPPY'){ctx.beginPath();ctx.moveTo(2,6);ctx.quadraticCurveTo(7,13,12,6);ctx.closePath();ctx.fill()}
+  else if(m==='CURIOUS'){ctx.beginPath();ctx.arc(8,8,2.5,0,7);ctx.stroke()}
+  else if(m==='SLEEPY'){ctx.beginPath();ctx.moveTo(5,8);ctx.lineTo(9,8);ctx.stroke()}
+  else{ctx.beginPath();ctx.moveTo(4,7);ctx.quadraticCurveTo(7,10,10,7);ctx.stroke()}
+  ctx.fillStyle='#00BFFF';ctx.globalAlpha=.6+.4*Math.sin(t*3);ctx.beginPath();ctx.arc(0,-40,3.5,0,7);ctx.fill();ctx.globalAlpha=1;
+  ctx.restore();ctx.restore()}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
