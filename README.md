@@ -55,6 +55,18 @@ jose@frontier:~$ ./lab --rules-of-engagement
 
 ---
 
+<div align="center">
+
+<img width="300" src="./profile/kazuki.svg" alt="Kazuki — Tamagotchi de pixel com olhos azuis que muda de humor" />
+
+<br/>
+
+<sub>KAZUKI · MEU COMPANHEIRO DIGITAL</sub>
+
+</div>
+
+---
+
 ## 01 / OPERATOR PROFILE
 
 I study how systems break so I can engineer how they survive — and I explore what
