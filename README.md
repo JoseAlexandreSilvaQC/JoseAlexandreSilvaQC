@@ -1,106 +1,209 @@
- 
-<!-- FRONTIER SYSTEMS | PROFILE README -->
+
+<!-- ========================================================= -->
+<!-- FRONTIER SYSTEMS | PROFILE README                          -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:5421A8,100:9B5DE5&height=220&section=header&text=FRONTIER%20SYSTEMS&fontSize=43&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Research%20%7C%20Engineering%20%7C%20Experimental%20Computing&descAlignY=58&descSize=15"/>
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=700&color=B78CFF&center=true&vCenter=true&width=700&lines=Exploring+the+frontier+of+technology;Cybersecurity+%7C+Quantum+Computing;AI+%7C+Post-Quantum+Cryptography;Building%2C+testing%2C+and+questioning+systems" alt="Typing SVG"/>
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050B18,45:102B55,100:00BFFF&text=FRONTIER%20SYSTEMS&fontColor=EAF8FF&fontSize=48&fontAlignY=38&desc=QUANTUM%20%7C%20MATHEMATICS%20%7C%20COMPUTATIONAL%20PHYSICS&descSize=13&descAlignY=58&animation=fadeIn" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-Frontier%20Research-7B2CBF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MINDSET-Experimental-5A189A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/APPROACH-Build%20%7C%20Test%20%7C%20Validate-3C096C?style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=39C5FF&center=true&vCenter=true&width=750&lines=Exploring+the+frontiers+of+computation;Quantum+Algorithms+%26+Hybrid+Systems;Mathematical+Models+%26+Theoretical+Physics;Experimental+Research+%7C+Systems+Engineering" />
+
+<br/>
+
+<sub>INDEPENDENT RESEARCH · COMPUTATIONAL EXPERIMENTS · SYSTEMS ENGINEERING</sub>
 
 </div>
 
 ---
 
-## `01 / About`
+## 01 / RESEARCH IDENTITY
 
-I am an aspiring **Frontier Systems Researcher & Engineer**, exploring the intersection of cybersecurity, advanced computing, artificial intelligence, and mathematical modeling.
+I am an independent technology researcher and systems engineering student interested in exploring new computational architectures at the intersection of mathematics, physics, quantum computing and cybersecurity.
 
-My approach is built around experimentation: understanding a problem, developing a model, implementing a solution, and testing its limits.
+My focus is not limited to using existing technologies. I am interested in understanding their foundations, testing their limits and investigating alternative computational models.
 
-I am especially interested in going beyond the use of existing tools by investigating new architectures, methods, and computational possibilities.
+**Research philosophy:** mathematical formulation → computational implementation → experimental validation → critical analysis.
 
-## `02 / Research domains`
+---
 
-| Domain | Exploration |
-|---|---|
-| Cybersecurity | Security engineering, adversarial testing, system resilience |
-| Quantum Computing | Quantum algorithms, QUBO, QAOA, Grover's algorithm |
-| Post-Quantum Cryptography | Lattice-based problems and quantum-resistant security |
-| Artificial Intelligence | Deep learning, neural networks, applied AI |
-| Computational Physics | Mathematical models and experimental simulations |
-| Advanced Systems | New computational architectures and hybrid approaches |
+## 02 / RESEARCH FRONTIERS
 
-## `03 / Selected projects`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Porsche Sales Intelligence Dashboard
-A data analytics dashboard built with HTML and Chart.js, exploring sales performance, delivery status, cancellations, and geographic distribution.
+### ◈ Quantum Computing
 
-[Explore the dashboard](https://josealexandresilvaqc.github.io/porsche-sales-intelligence/)
+- Grover and Shor algorithms
+- QAOA and QUBO optimization
+- Qubits and qudits
+- Quantum walks
+- Hybrid quantum-classical systems
+- Post-quantum security
 
-### SentimentScope
-A binary sentiment classification project using a PyTorch Transformer model and IMDb movie reviews.
+</td>
+<td width="50%" valign="top">
 
-**Stack:** Python · PyTorch · Hugging Face Tokenizers · Pandas · NumPy
+### ◈ String Theory & Theoretical Physics
 
-### SentinelForge
-An experimental security engineering project focused on CI/CD pipeline analysis, automated checks, and software supply-chain risks.
+- String theory foundations
+- Higher-dimensional mathematical structures
+- M-theory concepts
+- Geometry and spacetime models
+- Mathematical representations of physical systems
 
-**Focus:** GitHub Actions · Pipeline security · Automated testing
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## `04 / Current exploration`
+### ◈ String Computing
 
-- Quantum and classical optimization methods.
-- Quantum algorithms and their practical limitations.
-- Post-quantum security and lattice-based problems.
-- AI-assisted security research.
-- Experimental mathematical and computational models.
+An exploratory research direction investigating computational architectures inspired by mathematical structures associated with strings, dimensions and interactions.
 
-*Research ideas and early-stage experiments are not presented as validated results.*
+- Computational representations
+- Discrete mathematical structures
+- State-space models
+- Experimental architecture design
 
-## `05 / Technology stack`
+</td>
+<td width="50%" valign="top">
+
+### ◈ Mathematics & Computational Physics
+
+- Linear algebra
+- Optimization and graph theory
+- Numerical methods
+- Mathematical modeling
+- Simulation and falsifiable hypotheses
+- Computational experiments
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / SYSTEMS & CYBERSECURITY
+
+I also investigate the engineering and security of computational systems.
+
+- Cybersecurity research
+- DevSecOps and secure development
+- AI-assisted security analysis
+- Quantum-inspired security models
+- Resilient computational architectures
+
+---
+
+## 04 / RESEARCH LAB
+
+### Selected projects
+
+<table>
+<tr>
+<td width="100%">
+
+**PORSCHE SALES INTELLIGENCE**
+
+Business intelligence dashboard for sales analysis and interactive data visualization.
+
+`Python` · `Data Analysis` · `Dashboard`
+
+[Explore project](https://josealexandresilvaqc.github.io/porsche-sales-intelligence/)
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+**QRDDM-LAB**
+
+Experimental cybersecurity defense model inspired by quantum physics and relativity, exploring ternary simulation and curved digital fields.
+
+`Experimental Research` · `Quantum-Inspired Models`
+
+[Explore repository](https://github.com/JoseAlexandreSilvaQC/qrddm-lab)
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+**SENTINELFORGE**
+
+Security engineering project focused on automated analysis and pipeline protection.
+
+`Python` · `DevSecOps` · `CI/CD`
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+**SENTIMENTSCOPE**
+
+Sentiment classification experiment using a Transformer architecture and PyTorch on IMDb movie reviews.
+
+`PyTorch` · `Transformers` · `NLP`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 / EXPERIMENTAL DIRECTIONS
+
+| Research direction | Current characterization |
+|:--|:--|
+| Quantum algorithms | Learning and computational experiments |
+| Qudit architectures | Exploratory investigation |
+| String Computing | Conceptual and mathematical development |
+| Quantum-inspired defense | Experimental modeling |
+| Computational physics | Mathematical and numerical exploration |
+
+*Research hypotheses are not presented as experimentally established physical results.*
+
+---
+
+## 06 / TECHNOLOGY & ENGINEERING
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,linux,aws,pytorch,vscode,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,rust,linux,git,github,docker,aws, pytorch&theme=dark" />
 
-</div>
+<br/><br/>
 
-## `06 / GitHub statistics`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JoseAlexandreSilvaQC&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=B78CFF&icon_color=9B5DE5&text_color=E6D9FF&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAlexandreSilvaQC&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=B78CFF&text_color=E6D9FF" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=JoseAlexandreSilvaQC&theme=midnight-purple&hide_border=true&background=0D0718&ring=B78CFF&fire=9B5DE5&currStreakLabel=B78CFF" />
-
-</div>
-
-## `07 / Contribution activity`
-
-<div align="center">
-
-<img width="95%" src="https://raw.githubusercontent.com/JoseAlexandreSilvaQC/JoseAlexandreSilvaQC/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
+`Python` · `Qiskit` · `PyTorch` · `NumPy` · `Pandas` · `Linux` · `GitHub Actions`
 
 </div>
 
 ---
 
+## 07 / GITHUB ACTIVITY
+
 <div align="center">
 
-**FRONTIER SYSTEMS**
+<img width="100%" src="./github-metrics.svg" alt="GitHub Metrics" />
 
-*Explore beyond the known. Build beyond the available.*
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:5421A8,100:9B5DE5&height=100&section=footer"/>
+---
+
+## 08 / LONG-TERM VISION
+
+To investigate and engineer computational systems that connect mathematical abstraction, physical principles and practical technology.
+
+The long-term direction is to develop original models, test their mathematical consistency, implement computational prototypes and evaluate their actual capabilities.
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00BFFF,50:102B55,100:050B18" />
+
+<sub>FRONTIER SYSTEMS · EXPLORING WHAT COMPUTATION CAN BECOME</sub>
 
 </div>
