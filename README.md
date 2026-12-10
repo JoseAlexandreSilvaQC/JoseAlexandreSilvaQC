@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:010409,45:0A1A33,100:00BFFF&text=FRONTIER%20SYSTEMS&fontColor=EAF8FF&fontSize=52&fontAlignY=36&desc=SECURITY%20RESEARCH%20%7C%20BLUE%20TEAM%20ENGINEERING%20%7C%20STRING%20%26%20QUARK%20COMPUTING&descSize=12&descAlignY=57&animation=fadeIn" />
+<img width="100%" src="./profile/banner.svg" alt="FRONTIER SYSTEMS — Security Research Division" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=39C5FF&center=true&vCenter=true&width=760&lines=Blue%20Team%20engineering%20%26%20detection%20research%3BQuantum-inspired%20defense%20architectures%3BString%20%26%20Quark%20computing%20%28exploratory%20models%29%3BFormalize.%20Implement.%20Measure.%20Falsify." />
 
