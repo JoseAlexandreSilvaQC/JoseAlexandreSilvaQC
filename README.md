@@ -16,7 +16,7 @@
 
 <img width="100%" src="./profile/banner.svg" alt="FRONTIER SYSTEMS — Security Research Division" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=39C5FF&center=true&vCenter=true&width=760&lines=Blue%20Team%20engineering%20%26%20detection%20research%3BQuantum-inspired%20defense%20architectures%3BString%20%26%20Quark%20computing%20%28exploratory%20models%29%3BFormalize.%20Implement.%20Measure.%20Falsify." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=39C5FF&center=true&vCenter=true&width=760&lines=Blue%20Team%20engineering%20%26%20detection%20research%3BQuantum-inspired%20defense%20architectures%20computing%20%28exploratory%20models%29%3BFormalize.%20Implement.%20Measure.%20Falsify." />
 
 <br/>
 
