@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-labelledby="kt kd">
+  <title id="kt">Kazuki — pixel-art AI companion</title>
+  <desc id="kd">A small black digital creature with glowing electric-blue eyes and mouth, cycling through neutral, happy, curious, surprised, sad, angry and sleepy states, with blinking and idle breathing.</desc>
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>.emo{opacity:0}.eN{opacity:1}.zzz{opacity:0}
+.eN{animation:kN 28s linear infinite}.eH{animation:kH 28s linear infinite}
+.eC{animation:kC 28s linear infinite}.eU{animation:kU 28s linear infinite}
+.eS{animation:kS 28s linear infinite}.eA{animation:kA 28s linear infinite}
+.eZ{animation:kZ 28s linear infinite}
+@keyframes kN{0%,12.86%{opacity:1}14.29%,98.57%{opacity:0}100%{opacity:1}}
+@keyframes kH{0%,12.86%{opacity:0}14.29%,27.14%{opacity:1}28.57%,100%{opacity:0}}
+@keyframes kC{0%,27.14%{opacity:0}28.57%,41.43%{opacity:1}42.86%,100%{opacity:0}}
+@keyframes kU{0%,41.43%{opacity:0}42.86%,55.71%{opacity:1}57.14%,100%{opacity:0}}
+@keyframes kS{0%,55.71%{opacity:0}57.14%,70%{opacity:1}71.43%,100%{opacity:0}}
+@keyframes kA{0%,70%{opacity:0}71.43%,84.29%{opacity:1}85.71%,100%{opacity:0}}
+@keyframes kZ{0%,84.29%{opacity:0}85.71%,98.57%{opacity:1}100%{opacity:0}}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 3.7s linear infinite}
+@keyframes blink{0%,90%{transform:scaleY(1)}93%{transform:scaleY(.08)}96%,100%{transform:scaleY(1)}}
+.breathe{animation:breathe 3.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(2px)}}
+.zzz{animation:kZ 28s linear infinite,float 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.emo,.blink,.breathe,.zzz{animation:none}.emo{opacity:0}.eN{opacity:1}.zzz{opacity:0}}</style>
+  <rect x=".5" y=".5" width="359" height="319" rx="14" fill="#010409" stroke="#102B55"/>
+  <g class="breathe">
+    <path d="M110 40 H250 V50 H270 V60 H290 V240 H270 V250 H250 V260 H110 V250 H90 V240 H70 V60 H90 V50 H110 Z" fill="#060B16" stroke="#14305E" stroke-width="2"/>
+    <rect x="130" y="260" width="30" height="10" fill="#060B16" stroke="#14305E" stroke-width="2"/>
+    <rect x="200" y="260" width="30" height="10" fill="#060B16" stroke="#14305E" stroke-width="2"/>
+    <rect x="90" y="60" width="10" height="10" fill="#0E1B33"/>
+    <g filter="url(#glow)">
+      <g class="blink">
+        <g class="emo eN"><rect x="120" y="110" width="30" height="40" fill="#00BFFF"/><rect x="210" y="110" width="30" height="40" fill="#00BFFF"/><rect x="120" y="110" width="10" height="10" fill="#A9ECFF"/><rect x="210" y="110" width="10" height="10" fill="#A9ECFF"/></g>
+        <g class="emo eH"><rect x="110" y="130" width="10" height="10" fill="#00BFFF"/><rect x="120" y="120" width="10" height="10" fill="#00BFFF"/><rect x="130" y="120" width="10" height="10" fill="#00BFFF"/><rect x="140" y="130" width="10" height="10" fill="#00BFFF"/><rect x="200" y="130" width="10" height="10" fill="#00BFFF"/><rect x="210" y="120" width="10" height="10" fill="#00BFFF"/><rect x="220" y="120" width="10" height="10" fill="#00BFFF"/><rect x="230" y="130" width="10" height="10" fill="#00BFFF"/></g>
+        <g class="emo eC"><rect x="120" y="115" width="30" height="30" fill="#00BFFF"/><rect x="210" y="105" width="30" height="50" fill="#00BFFF"/><rect x="120" y="115" width="10" height="10" fill="#A9ECFF"/><rect x="210" y="105" width="10" height="10" fill="#A9ECFF"/><rect x="210" y="90" width="30" height="10" fill="#39C5FF"/></g>
+        <g class="emo eU"><rect x="110" y="115" width="40" height="30" fill="#00BFFF"/><rect x="120" y="105" width="20" height="10" fill="#00BFFF"/><rect x="120" y="145" width="20" height="10" fill="#00BFFF"/><rect x="200" y="115" width="40" height="30" fill="#00BFFF"/><rect x="210" y="105" width="20" height="10" fill="#00BFFF"/><rect x="210" y="145" width="20" height="10" fill="#00BFFF"/><rect x="120" y="115" width="10" height="10" fill="#A9ECFF"/><rect x="210" y="115" width="10" height="10" fill="#A9ECFF"/></g>
+        <g class="emo eS"><rect x="120" y="130" width="30" height="20" fill="#00BFFF"/><rect x="210" y="130" width="30" height="20" fill="#00BFFF"/><rect x="140" y="120" width="10" height="10" fill="#39C5FF"/><rect x="210" y="120" width="10" height="10" fill="#39C5FF"/><rect x="120" y="155" width="10" height="10" fill="#7FE3FF"/></g>
+        <g class="emo eA"><rect x="110" y="110" width="10" height="10" fill="#00BFFF"/><rect x="120" y="120" width="10" height="10" fill="#00BFFF"/><rect x="130" y="130" width="10" height="10" fill="#00BFFF"/><rect x="230" y="110" width="10" height="10" fill="#00BFFF"/><rect x="220" y="120" width="10" height="10" fill="#00BFFF"/><rect x="210" y="130" width="10" height="10" fill="#00BFFF"/></g>
+        <g class="emo eZ"><rect x="120" y="140" width="30" height="10" fill="#00BFFF"/><rect x="210" y="140" width="30" height="10" fill="#00BFFF"/></g>
+      </g>
+      <g class="emo eN"><rect x="170" y="190" width="20" height="10" fill="#39C5FF"/></g>
+      <g class="emo eH"><rect x="160" y="190" width="10" height="10" fill="#39C5FF"/><rect x="170" y="200" width="10" height="10" fill="#39C5FF"/><rect x="180" y="200" width="10" height="10" fill="#39C5FF"/><rect x="190" y="190" width="10" height="10" fill="#39C5FF"/><rect x="100" y="160" width="10" height="10" fill="#155A8C"/><rect x="250" y="160" width="10" height="10" fill="#155A8C"/></g>
+      <g class="emo eC"><rect x="190" y="190" width="10" height="10" fill="#39C5FF"/></g>
+      <g class="emo eU"><rect x="160" y="185" width="40" height="30" fill="#39C5FF"/><rect x="170" y="195" width="20" height="10" fill="#060B16"/></g>
+      <g class="emo eS"><rect x="160" y="210" width="10" height="10" fill="#39C5FF"/><rect x="170" y="200" width="10" height="10" fill="#39C5FF"/><rect x="180" y="200" width="10" height="10" fill="#39C5FF"/><rect x="190" y="210" width="10" height="10" fill="#39C5FF"/></g>
+      <g class="emo eA"><rect x="160" y="200" width="10" height="10" fill="#39C5FF"/><rect x="170" y="190" width="10" height="10" fill="#39C5FF"/><rect x="180" y="190" width="10" height="10" fill="#39C5FF"/><rect x="190" y="200" width="10" height="10" fill="#39C5FF"/></g>
+      <g class="emo eZ"><rect x="170" y="200" width="20" height="10" fill="#39C5FF"/></g>
+      <g class="zzz">
+        <rect x="295" y="70" width="30" height="10" fill="#39C5FF"/><rect x="315" y="80" width="10" height="10" fill="#39C5FF"/>
+        <rect x="305" y="90" width="10" height="10" fill="#39C5FF"/><rect x="295" y="100" width="30" height="10" fill="#39C5FF"/>
+        <rect x="315" y="40" width="20" height="10" fill="#39C5FF"/><rect x="325" y="50" width="10" height="10" fill="#39C5FF"/>
+        <rect x="315" y="60" width="20" height="10" fill="#39C5FF"/>
+      </g>
+    </g>
+  </g>
+  <line x1="70" y1="282" x2="290" y2="282" stroke="#102B55" stroke-width="1"/>
+  <text x="70" y="303" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#8FA9C4">KAZUKI</text>
+  <text x="170" y="303" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="10" letter-spacing="1" fill="#5A7A99">MOOD</text>
+  <text class="emo eN" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">NEUTRAL</text>
+  <text class="emo eH" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">HAPPY</text>
+  <text class="emo eC" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">CURIOUS</text>
+  <text class="emo eU" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">SURPRISED</text>
+  <text class="emo eS" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">SAD</text>
+  <text class="emo eA" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">ANGRY</text>
+  <text class="emo eZ" x="290" y="303" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#39C5FF">SLEEPY</text>
+</svg>
