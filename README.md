@@ -291,7 +291,7 @@ security — and keep pushing on what computation can become.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00BFFF,55:0A1A33,100:010409" />
+<img width="100%" src="./profile/footer.svg" alt="" />
 
 <sub>FRONTIER SYSTEMS · SECURITY RESEARCH DIVISION</sub>
 
