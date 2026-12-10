@@ -57,11 +57,15 @@ jose@frontier:~$ ./lab --rules-of-engagement
 
 <div align="center">
 
-<img width="300" src="./profile/kazuki.svg" alt="Kazuki — Tamagotchi de pixel com olhos azuis que muda de humor" />
+<img width="100%" src="./profile/kazuki-aqua.svg" alt="KAZUKI — a cute cartoon robot with glowing blue eyes swimming across a black digital ocean, chasing a digital fish" />
 
 <br/>
 
-<sub>KAZUKI · MEU COMPANHEIRO DIGITAL</sub>
+<sub>KAZUKI · AQUA MODE — HE SWIMS, HE CHASES, HE FEELS</sub>
+
+<br/><br/>
+
+<a href="https://josealexandresilvaqc.github.io/JoseAlexandreSilvaQC/kazuki.html"><img src="https://img.shields.io/badge/PLAY_WITH_KAZUKI-FULL_SCREEN_%26_INTERACTIVE-00BFFF?style=for-the-badge&labelColor=010409" /></a>
 
 </div>
 
