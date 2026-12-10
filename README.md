@@ -1,209 +1,277 @@
+<!-- ================================================================
+     ███████╗██████╗  ██████╗ ███╗   ██╗████████╗██╗███████╗██████╗ 
+     ██╔════╝██╔══██╗██╔═══██╗████╗  ██║╚══██╔══╝██║██╔════╝██╔══██╗
+     █████╗  ██████╔╝██║   ██║██╔██╗ ██║   ██║   ██║█████╗  ██████╔╝
+     ██╔══╝  ██╔══██╗██║   ██║██║╚██╗██║   ██║   ██║██╔══╝  ██╔══██╗
+     ██║     ██║  ██║╚██████╔╝██║ ╚████║   ██║   ██║███████╗██║  ██║
+     ╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚═╝╚══════╝╚═╝  ╚═╝
+     SECURITY RESEARCH · QUANTUM THEORY · COMPUTATIONAL PHYSICS
+================================================================= -->
 
-<!-- ========================================================= -->
-<!-- FRONTIER SYSTEMS | PROFILE README                          -->
-<!-- ========================================================= -->
+<p align="center">
+  <img src="https://i.imgur.com/placeholder.png" width="100%" height="0">
+</p>
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050B18,45:102B55,100:00BFFF&text=FRONTIER%20SYSTEMS&fontColor=EAF8FF&fontSize=48&fontAlignY=38&desc=QUANTUM%20%7C%20MATHEMATICS%20%7C%20COMPUTATIONAL%20PHYSICS&descSize=13&descAlignY=58&animation=fadeIn" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=39C5FF&center=true&vCenter=true&width=750&lines=Exploring+the+frontiers+of+computation;Quantum+Algorithms+%26+Hybrid+Systems;Mathematical+Models+%26+Theoretical+Physics;Experimental+Research+%7C+Systems+Engineering" />
-
-<br/>
-
-<sub>INDEPENDENT RESEARCH · COMPUTATIONAL EXPERIMENTS · SYSTEMS ENGINEERING</sub>
-
+<img width="100%" height="380" src="https://capsule-render.vercel.app/api?type=rect&color=000000&text=&height=380" />
 </div>
 
----
+<h1 align="center">
+  <a href="#">
+    <img src="https://img.shields.io/badge/FRONTIER%20SYSTEMS-black?style=flat&labelColor=000000&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMEQ0RkYiIHN0cm9rZS13aWR0aD0iMS41Ij48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iMTAiIHJ5PSI0Ii8+PGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iMTAiLz48L3N2Zz4=&logoColor=00D4FF" alt="FRONTIER SYSTEMS">
+  </a>
+</h1>
 
-## 01 / RESEARCH IDENTITY
+<p align="center">
+  <code style="color: #00D4FF; font-family: 'JetBrains Mono';">[ QUANTUM · STRING COMPUTING · QUARK DYNAMICS · OFFENSIVE RESEARCH ]</code>
+</p>
 
-I am an independent technology researcher and systems engineering student interested in exploring new computational architectures at the intersection of mathematics, physics, quantum computing and cybersecurity.
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS—ACTIVE-00D4FF?style=flat-square&labelColor=000000&logoColor=00D4FF" />
+  <img src="https://img.shields.io/badge/CLEARANCE—RESEARCH-000000?style=flat-square&labelColor=1A1A1A" />
+  <img src="https://img.shields.io/badge/LOCATION—DISTRIBUTED-000000?style=flat-square&labelColor=1A1A1A" />
+</p>
 
-My focus is not limited to using existing technologies. I am interested in understanding their foundations, testing their limits and investigating alternative computational models.
-
-**Research philosophy:** mathematical formulation → computational implementation → experimental validation → critical analysis.
-
----
-
-## 02 / RESEARCH FRONTIERS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Quantum Computing
-
-- Grover and Shor algorithms
-- QAOA and QUBO optimization
-- Qubits and qudits
-- Quantum walks
-- Hybrid quantum-classical systems
-- Post-quantum security
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ String Theory & Theoretical Physics
-
-- String theory foundations
-- Higher-dimensional mathematical structures
-- M-theory concepts
-- Geometry and spacetime models
-- Mathematical representations of physical systems
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ String Computing
-
-An exploratory research direction investigating computational architectures inspired by mathematical structures associated with strings, dimensions and interactions.
-
-- Computational representations
-- Discrete mathematical structures
-- State-space models
-- Experimental architecture design
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Mathematics & Computational Physics
-
-- Linear algebra
-- Optimization and graph theory
-- Numerical methods
-- Mathematical modeling
-- Simulation and falsifiable hypotheses
-- Computational experiments
-
-</td>
-</tr>
-</table>
+<br/>
 
 ---
 
-## 03 / SYSTEMS & CYBERSECURITY
+## ◆ 01 · MANIFESTO
 
-I also investigate the engineering and security of computational systems.
+> *"Não existe defesa sem compreensão ofensiva do sistema. Não existe inovação sem violação controlada das regras conhecidas."*
 
-- Cybersecurity research
-- DevSecOps and secure development
-- AI-assisted security analysis
-- Quantum-inspired security models
-- Resilient computational architectures
+Sou pesquisador independente em cibersegurança ofensiva e teoria computacional. Meu trabalho opera na intersecção entre três domínios que a academia tradicional mantém separados: **cibersegurança de alto nível**, **teoria de cordas aplicada à computação** e **dinâmica de quarks como modelo de estados discretos**.
 
----
+Minha filosofia de pesquisa é simples: formular matematicamente, implementar computacionalmente, validar experimentalmente, publicar criticamente. Cada linha de código é uma hipótese. Cada exploit é um teorema refutado.
 
-## 04 / RESEARCH LAB
-
-### Selected projects
-
-<table>
-<tr>
-<td width="100%">
-
-**PORSCHE SALES INTELLIGENCE**
-
-Business intelligence dashboard for sales analysis and interactive data visualization.
-
-`Python` · `Data Analysis` · `Dashboard`
-
-[Explore project](https://josealexandresilvaqc.github.io/porsche-sales-intelligence/)
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-**QRDDM-LAB**
-
-Experimental cybersecurity defense model inspired by quantum physics and relativity, exploring ternary simulation and curved digital fields.
-
-`Experimental Research` · `Quantum-Inspired Models`
-
-[Explore repository](https://github.com/JoseAlexandreSilvaQC/qrddm-lab)
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-**SENTINELFORGE**
-
-Security engineering project focused on automated analysis and pipeline protection.
-
-`Python` · `DevSecOps` · `CI/CD`
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-**SENTIMENTSCOPE**
-
-Sentiment classification experiment using a Transformer architecture and PyTorch on IMDb movie reviews.
-
-`PyTorch` · `Transformers` · `NLP`
-
-</td>
-</tr>
-</table>
+<br/>
 
 ---
 
-## 05 / EXPERIMENTAL DIRECTIONS
-
-| Research direction | Current characterization |
-|:--|:--|
-| Quantum algorithms | Learning and computational experiments |
-| Qudit architectures | Exploratory investigation |
-| String Computing | Conceptual and mathematical development |
-| Quantum-inspired defense | Experimental modeling |
-| Computational physics | Mathematical and numerical exploration |
-
-*Research hypotheses are not presented as experimentally established physical results.*
-
----
-
-## 06 / TECHNOLOGY & ENGINEERING
+## ◆ 02 · DOMÍNIOS DE PESQUISA
 
 <div align="center">
+<table width="100%" border="0" cellpadding="20">
+<tr>
+<td width="33%" valign="top" align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,rust,linux,git,github,docker,aws, pytorch&theme=dark" />
+### 🜏 OFFENSIVE CYBER
+
+<br/>
+
+<code style="font-size:13px;">Red Team Operations · Malware Research · Zero-Day Analysis · Reverse Engineering · Exploit Development · Adversarial AI · Evasion Techniques</code>
 
 <br/><br/>
 
-`Python` · `Qiskit` · `PyTorch` · `NumPy` · `Pandas` · `Linux` · `GitHub Actions`
+*Atacar para entender. Entender para proteger.*
 
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🝊 STRING COMPUTING
+
+<br/>
+
+<code style="font-size:13px;">Topologia de Calabi-Yau · Dimensões Compactificadas · Estados Vibracionais · Modelos de Membrana · Arquiteturas Não-Locais · Teoria-M Computacional</code>
+
+<br/><br/>
+
+*Se o universo é uma corda vibrando, a computação é sua partitura.*
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🝆 QUARK DYNAMICS
+
+<br/>
+
+<code style="font-size:13px;">Carga de Cor · Confinamento · Gluons como Estados Discretos · Cromodinâmica Quântica Digital · Qutrits · Simulações de Hadronização · Modelos de Sabor</code>
+
+<br/><br/>
+
+*Três cores. Seis sabores. Um sistema computacional.*
+
+</td>
+</tr>
+</table>
 </div>
+
+<br/>
 
 ---
 
-## 07 / GITHUB ACTIVITY
+## ◆ 03 · TRABALHOS SELECIONADOS
 
-<div align="center">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td width="100%" bgcolor="#0A0A0A" style="border:1px solid #1A1A1A; padding:24px;">
 
-<img width="100%" src="./github-metrics.svg" alt="GitHub Metrics" />
+### <sub style="color:#00D4FF">001</sub> QRDDM-LAB · Quantum-Relativistic Digital Defense Model
 
-</div>
+Modelo experimental de defesa cibernética inspirado em relatividade geral e mecânica quântica. Introduce o conceito de **campos digitais curvos** e **simulação ternária** como alternativa a modelos booleanos tradicionais.
+
+<code style="color:#888;">`EXPERIMENTAL` `QUANTUM-INSPIRED` `CURVED-STATE-MACHINES`</code>
+
+[⟶ Explorar repositório](https://github.com/JoseAlexandreSilvaQC/qrddm-lab)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td width="100%" bgcolor="#0A0A0A" style="border:1px solid #1A1A1A; padding:24px;">
+
+### <sub style="color:#00D4FF">002</sub> SENTINELFORGE · Automated Security Engineering
+
+Pipeline de análise automatizada focado em detecção de vulnerabilidades, threat modeling assistido por IA e hardening de infraestrutura crítica.
+
+<code style="color:#888;">`PYTHON` `DEVSECOPS` `CI/CD` `THREAT-INTELLIGENCE`</code>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td width="100%" bgcolor="#0A0A0A" style="border:1px solid #1A1A1A; padding:24px;">
+
+### <sub style="color:#00D4FF">003</sub> STRINGVM · Computational String Theory Sandbox
+
+Ambiente experimental para simulação de estados vibracionais em estruturas de Calabi-Yau compactificadas e sua tradução para modelos de estados computacionais.
+
+<code style="color:#888;">`THEORETICAL` `MATHEMATICS` `NUMERICAL-SIMULATION`</code>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td width="100%" bgcolor="#0A0A0A" style="border:1px solid #1A1A1A; padding:24px;">
+
+### <sub style="color:#00D4FF">004</sub> SENTIMENTSCOPE · Transformer Architecture Research
+
+Classificação de sentimento usando arquiteturas Transformer em PyTorch sobre corpus cinematográfico. Estudo de atenção multi-head e otimização de hiperparâmetros.
+
+<code style="color:#888;">`PYTORCH` `TRANSFORMERS` `NLP` `ATTENTION-MECHANISMS`</code>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ---
 
-## 08 / LONG-TERM VISION
+## ◆ 04 · ARSENAL TÉCNICO
 
-To investigate and engineer computational systems that connect mathematical abstraction, physical principles and practical technology.
+<div align="center">
+<table width="100%" border="0" cellpadding="16">
+<tr>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">ofensiva · pesquisa</code>
+</td>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">segurança · sistemas</code>
+</td>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">baixo nível</code>
+</td>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/QISKIT-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">quantum</code>
+</td>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/KALI-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">offensive os</code>
+</td>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/PYTORCH-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">ML adversarial</code>
+</td>
+<td align="center" width="14%">
+  <img src="https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&labelColor=1A1A1A&color=000000" /><br/>
+  <code style="color:#00D4FF; font-size:11px;">isolamento</code>
+</td>
+</tr>
+</table>
+</div>
 
-The long-term direction is to develop original models, test their mathematical consistency, implement computational prototypes and evaluate their actual capabilities.
+<div align="center">
+<br/>
+<sub style="color:#555; font-family: 'JetBrains Mono'; font-size:11px;">LINUX · GIT · GITHUB ACTIONS · AWS · NUMPY · PANDAS · WIRESHARK · BURP · GHIDRA · IDA · RADARE2</sub>
+</div>
+
+<br/>
+
+---
+
+## ◆ 05 · DIREÇÕES EXPERIMENTAIS ATUAIS
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00BFFF,50:102B55,100:050B18" />
-
-<sub>FRONTIER SYSTEMS · EXPLORING WHAT COMPUTATION CAN BECOME</sub>
+| `DIREÇÃO` | `ESTADO` | `FOCO` |
+|:--|:--|:--|
+| `QUTRIT ARQUITECTURES` | ▓▓▓▓▓▓▓░░░ 70% | Pesquisa exploratória em sistemas de três estados |
+| `STRING COMPUTING` | ▓▓▓▓░░░░░░ 40% | Desenvolvimento matemático conceitual |
+| `QUARK DYNAMICS` | ▓▓▓▓▓░░░░░ 50% | Modelagem computacional de confinamento |
+| `QUANTUM DEFENSE` | ▓▓▓▓▓▓▓▓░░ 80% | Modelos experimentais operacionais |
+| `ADVERSARIAL AI` | ▓▓▓▓▓▓░░░░ 60% | Ataques a LLMs e evasão de classificadores |
 
 </div>
+
+<sub align="center" style="color:#555;">*Hipóteses de pesquisa não são apresentadas como resultados físicos experimentalmente estabelecidos.*</sub>
+
+<br/>
+
+---
+
+## ◆ 06 · VISÃO DE LONGO PRAZO
+
+> Desenvolver modelos originais que conectem abstração matemática, princípios físicos e engenharia de sistemas seguros. Testar sua consistência. Implementar protótipos. Avaliar suas capacidades reais. Publicar o que resiste à falsificação.
+
+O futuro da cibersegurança não é mais defensivo. É **preditivo**, **quântico** e **geometricamente fundamentado**. Estou construindo as ferramentas para esse futuro.
+
+<br/>
+
+---
+
+<div align="center">
+  <img src="https://img.shields.io/badge/◈_CONTATO-black?style=for-the-badge&labelColor=000000" />
+</div>
+
+<p align="center">
+  <a href="mailto:josealexandresilvaqc@proton.me"><img src="https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=protonmail&logoColor=00D4FF&labelColor=000000" /></a>
+  <a href="https://github.com/JoseAlexandreSilvaQC"><img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=00D4FF&labelColor=000000" /></a>
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=00D4FF&labelColor=000000" /></a>
+  <a href="https://josealexandresilvaqc.github.io/porsche-sales-intelligence/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=vercel&logoColor=00D4FF&labelColor=000000" /></a>
+</p>
+
+<br/>
+
+<div align="center">
+  <sub style="color:#444; font-family: 'JetBrains Mono'; font-size:10px;">
+  FRONTIER SYSTEMS © MMXXVI · EXPLORING WHAT COMPUTATION CAN BECOME<br/>
+  "The map is not the territory. The code is not the system. The exploit is the proof."
+  </sub>
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JoseAlexandreSilvaQC&style=flat-square&color=00D4FF&labelColor=000000&label=VIEWERS" />
+  <img src="https://img.shields.io/github/followers/JoseAlexandreSilvaQC?style=flat-square&color=00D4FF&labelColor=000000&logo=github" />
+  <img src="https://img.shields.io/github/stars/JoseAlexandreSilvaQC?style=flat-square&color=00D4FF&labelColor=000000&logo=star" />
+</p>
+
+<!-- ========================================================= -->
+<!-- END OF FRONTIER SYSTEMS · QUANTUM / STRING / QUARK        -->
+<!-- ========================================================= -->
